@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sajid Shaikh  
 
-💻 **Java Backend Developer (3.5+ years)**  
+💻 **Java Backend Developer (3.4 years)**  
 🚀 Specializing in **Spring Boot | Microservices | REST APIs | Security**  
 ☁️ Hands-on with **Docker | Kafka | AWS | Hibernate | SQL (MySQL & Oracle)**  
 🌱 Exploring **System Design & Cloud Deployments**  
